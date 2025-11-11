@@ -1,0 +1,7 @@
+streamlit
+newsapi-python
+transformers
+torch
+newspaper3k
+pandas
+lxml_html_clean
